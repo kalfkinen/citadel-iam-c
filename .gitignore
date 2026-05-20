@@ -1,0 +1,5 @@
+citadel-iamd
+*.o
+*.log
+*.tmp
+.DS_Store
